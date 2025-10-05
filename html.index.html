@@ -1,0 +1,55 @@
+<section class="sova-promise">
+    <div class="promise-container">
+        <div class="promise-card">
+            <h3 class="card-title">Timeless Design</h3>
+            <p class="card-text">Every Sova piece is crafted to transcend trends, ensuring a sophisticated, lasting addition to your wardrobe.</p>
+        </div>
+        <div class="promise-card">
+            <h3 class="card-title">Sustainable Craft</h3>
+            <p class="card-text">We partner with ethical suppliers and use premium, responsibly-sourced materials for every garment.</p>
+        </div>
+        <div class="promise-card">
+            <h3 class="card-title">Perfect Fit</h3>
+            <p class="card-text">Our tailoring process focuses on precision and comfort, providing a flawless silhouette for professional excellence.</p>
+        </div>
+    </div>
+</section>
+.sova-promise {
+    padding: 60px 20px;
+    background-color: #f8f8f8; /* Light gray background for contrast */
+}
+
+.promise-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 30px; /* Space between the columns */
+    text-align: center;
+}
+
+.promise-card {
+    flex: 1;
+    padding: 20px;
+}
+
+.card-title {
+    font-family: serif; /* Elegant font */
+    font-size: 24px;
+    color: #333333; /* Dark, professional color */
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.card-text {
+    font-family: sans-serif; /* Readable font */
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555555;
+}
+
+/* Make it responsive for smaller screens */
+@media (max-width: 768px) {
+    .promise-container {
+        flex-direction: column;
+    }
+}
